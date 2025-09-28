@@ -1,1 +1,2 @@
 echo "This is file a" > a.txt
+echo "This is a new line in a.txt" >> a.txt
